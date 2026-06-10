@@ -1,0 +1,41 @@
+name: halisi_app
+description: HALISI APP - Complete House Rental Management System.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_riverpod: ^2.6.1
+  # firebase_core: ^3.10.1
+  # firebase_auth: ^5.4.1
+  # cloud_firestore: ^5.6.2
+  # firebase_storage: ^12.4.1
+  # firebase_messaging: ^15.2.1
+  intl: ^0.18.1
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  # google_maps_flutter: ^2.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
